@@ -1,0 +1,27 @@
+{
+  "company_name": "YOUR COMPANY NAME",
+  "reg_no": "12345678",
+  "tin_no": "D12345678901",
+  "msic_code": "47520",
+  "company_address": "YOUR COMPANY ADDRESS",
+  "company_phones": "012-1234567 (Sales), 012-7654321 (Admin)",
+  "company_email": "info@yourcompany.com",
+  "customer_name": "Customer Name",
+  "customer_phone": "012-9876543",
+  "receipt_no": "CS2507/0898",
+  "receipt_date": "24/07/2025",
+  "payment_method": "TRF",
+  "items": [
+    {
+      "desc": "Product Description",
+      "qty": 2.0,
+      "uom": "PCS",
+      "u_price": 25.0,
+      "discount": 0.0
+    }
+  ],
+  "rounding_adj": 0.0,
+  "amount_in_words": "MALAYSIAN RINGGIT FIFTY ONLY",
+  "bank_name": "Maybank",
+  "bank_account": "123456789012"
+}
